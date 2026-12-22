@@ -1,81 +1,46 @@
 <picture><source media="(max-width: 600px)" srcset="./assets/motion-hd/mobile.gif"><img width="100%" src="./assets/motion-hd/cover.gif" alt="Alexandre Blanchard · DXT Research"></picture>
 
-[View the 3D animation](./assets/motion-hd/cover.gif) · [Still image](./assets/titanium/cover.jpg)
+# Alexandre Blanchard
 
-I’m Alexandre, founder of **DXT Research**. I build Windows utilities and AI tools. I work with coding agents and check their output against test logs and real sessions.
+**Independent AI & Systems Engineer · Founder of DXT Research**
 
-[Featured tools](#featured-tools) · [Applications](#applications) · [Research notes](#research-notes)
+I taught myself to build software by following questions I could test. Does a Windows setting actually improve the next match? Did a coding agent run every test it says passed? Those questions became [DrDXT](https://github.com/ablanchard-dev/drdxt) and [ClaimCheck](https://github.com/ablanchard-dev/claimcheck).
 
-## Featured tools
+I work across Windows systems, applied AI and data analysis. I use coding agents in my own development process, then check their work against logs, tests and real sessions.
 
-<a href="https://github.com/ablanchard-dev/drdxt"><picture><source media="(max-width: 600px)" srcset="./assets/motion-hd/drdxt-mobile.gif"><img width="100%" src="./assets/motion-hd/drdxt.gif" alt="DrDXT"></picture></a>
+[Selected work](#selected-work) · [Research](#dxt-research) · [Tools](#tools-i-use) · [Contact](#activity-and-contact) · [Still cover](./assets/titanium/cover.jpg)
 
-A setting that helps on one gaming PC can hurt on another. I built DrDXT to compare performance across matches on the machine you actually play on. It rolls back changes that make things worse, and you can undo any adjustment.
+## Selected work
 
-<sub>Windows · C# · .NET · GPL-3.0</sub> · [View repository](https://github.com/ablanchard-dev/drdxt)
+| Project | What I built |
+| :--- | :--- |
+| [**DrDXT**](https://github.com/ablanchard-dev/drdxt#readme) | A Windows utility that compares game performance across matches and rolls back settings that hurt it. |
+| [**ClaimCheck**](https://github.com/ablanchard-dev/claimcheck#readme) | A Claude Code hook that checks a coding agent’s claims against its own tool output. |
+| [**Lumenia**](https://github.com/ablanchard-dev/lumenia#readme) | A conversational app for neurodivergent people who want to break down a task or rehearse a conversation. |
+| [**Edge Factory**](https://github.com/ablanchard-dev/edge-factory#readme) | A research pipeline for testing trading hypotheses. None of the 66 recorded verdicts established a robust edge. |
 
-<a href="https://github.com/ablanchard-dev/claimcheck"><picture><source media="(max-width: 600px)" srcset="./assets/motion-hd/claimcheck-mobile.gif"><img width="100%" src="./assets/motion-hd/claimcheck.gif" alt="ClaimCheck"></picture></a>
+## DXT Research
 
-An agent says **170 tests passed**. The log shows **162**. Where did the other eight come from?
+DXT Research is my independent lab. I’m interested in how a system decides it has enough evidence to act, and how it can recover when a decision goes wrong.
 
-ClaimCheck compares the agent’s final message with tool output from the same turn. It can block a contradictory report without rerunning the tests. The eight empty slots show the discrepancy in this example.
+**Agent reliability.** I’m exploring which claims an automated check can verify from a transcript and when an agent should ask for human review. [Replay a discrepancy in ClaimCheck](https://github.com/ablanchard-dev/claimcheck#quick-start).
 
-<sub>Python · Claude Code Stop hook</sub> · [View repository](https://github.com/ablanchard-dev/claimcheck)
+**Multimodal learning.** I’m studying joint-embedding predictive architectures (JEPA) and how models can learn from changes over time. My [gameplay video project](https://github.com/ablanchard-dev/warzone-ai-montage) is a separate work in progress that combines on-screen events and speech to find highlights.
 
-## Applications
+## Tools I use
 
-<a href="https://github.com/ablanchard-dev/dexcheck"><picture><source media="(max-width: 600px)" srcset="./assets/motion-hd/dexcheck-mobile.gif"><img width="100%" src="./assets/motion-hd/dexcheck.gif" alt="DexCheck"></picture></a>
+![Python](https://img.shields.io/badge/Python-17181E?style=flat-square&logo=python&logoColor=FF509E)
+![.NET](https://img.shields.io/badge/.NET-17181E?style=flat-square&logo=dotnet&logoColor=FF509E)
+![FastAPI](https://img.shields.io/badge/FastAPI-17181E?style=flat-square&logo=fastapi&logoColor=FF509E)
+![SQLite](https://img.shields.io/badge/SQLite-17181E?style=flat-square&logo=sqlite&logoColor=FF509E)
+![OpenCV](https://img.shields.io/badge/OpenCV-17181E?style=flat-square&logo=opencv&logoColor=FF509E)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-17181E?style=flat-square&logo=ffmpeg&logoColor=FF509E)
+![Docker](https://img.shields.io/badge/Docker-17181E?style=flat-square&logo=docker&logoColor=FF509E)
 
-During a screen share, the player runs DexCheck while a moderator reviews the findings. It reads local Windows traces, writes its own report and makes no network requests.
+I use C# and .NET for Windows applications, Python for evaluation and automation, and FastAPI with SQLite for small web services. For video work I combine OpenCV, Whisper and FFmpeg.
 
-<sub>Windows · Call of Duty · Supervised review</sub> · [View repository](https://github.com/ablanchard-dev/dexcheck)
+## Activity and contact
 
-<a href="https://github.com/ablanchard-dev/warzone-ai-montage"><picture><source media="(max-width: 600px)" srcset="./assets/motion-hd/warzone-ai-montage-mobile.gif"><img width="100%" src="./assets/motion-hd/warzone-ai-montage.gif" alt="Warzone AI Montage"></picture></a>
+<!-- activity --><a href="https://github.com/ablanchard-dev?tab=repositories">All public repositories</a><!-- /activity --> · [Public contributions](https://github.com/ablanchard-dev?tab=overview) · [DrDXT Discord](https://discord.gg/z6HJWDzfB3)
 
-**Work in progress.** I’m combining kill banners, audio cues and speech transcripts to find highlights in gameplay footage. FFmpeg assembles the selected clips into a montage.
-
-<sub>Python · OpenCV · Whisper · FFmpeg</sub> · [View repository](https://github.com/ablanchard-dev/warzone-ai-montage)
-
-<a href="https://github.com/ablanchard-dev/lumenia"><picture><source media="(max-width: 600px)" srcset="./assets/motion-hd/lumenia-mobile.gif"><img width="100%" src="./assets/motion-hd/lumenia.gif" alt="Lumenia"></picture></a>
-
-I built Lumenia for neurodivergent people who want to break down a task, put a recurring thought into words or rehearse a conversation. I kept the interface simple and the language direct.
-
-<sub>FastAPI · SQLite · Conversational AI</sub> · [View repository](https://github.com/ablanchard-dev/lumenia)
-
-## Research notes
-
-I publish negative results too. Across **66 recorded verdicts**, Edge Factory found no robust trading edge.
-
-<details>
-<summary>Explore four quantitative research projects</summary>
-
-<a href="https://github.com/ablanchard-dev/edge-factory"><picture><source media="(max-width: 600px)" srcset="./assets/motion-hd/edge-factory-mobile.gif"><img width="100%" src="./assets/motion-hd/edge-factory.gif" alt="Edge Factory"></picture></a>
-
-I built a pipeline to generate candidate strategies, account for trading costs and challenge the results with statistical tests. Each block below represents one recorded verdict.
-
-<sub>Strategy evaluation · Backtesting</sub> · [View repository](https://github.com/ablanchard-dev/edge-factory)
-
-<a href="https://github.com/ablanchard-dev/polyoracle"><picture><source media="(max-width: 600px)" srcset="./assets/motion-hd/polyoracle-mobile.gif"><img width="100%" src="./assets/motion-hd/polyoracle.gif" alt="Polyoracle"></picture></a>
-
-Can a prediction-market wallet’s track record hold up on new data? Polyoracle checks that question on a separate sample and simulates copying the signals that survive.
-
-<sub>Python · FastAPI · Next.js</sub> · [View repository](https://github.com/ablanchard-dev/polyoracle)
-
-<a href="https://github.com/ablanchard-dev/dexterio"><picture><source media="(max-width: 600px)" srcset="./assets/motion-hd/dexterio-mobile.gif"><img width="100%" src="./assets/motion-hd/dexterio.gif" alt="DexterioBOT"></picture></a>
-
-I backtested roughly twenty families of strategies. None passed the statistical checks. I kept the experiments so others can examine how each idea failed.
-
-<sub>US index futures · ETFs</sub> · [View repository](https://github.com/ablanchard-dev/dexterio)
-
-<a href="https://github.com/ablanchard-dev/hyperdex"><picture><source media="(max-width: 600px)" srcset="./assets/motion-hd/hyperdex-mobile.gif"><img width="100%" src="./assets/motion-hd/hyperdex.gif" alt="HyperDex"></picture></a>
-
-HyperDex separates strategy evaluation from order simulation. The two paths below represent a source account and its simulated copy.
-
-<sub>Hyperliquid · Paper trading</sub> · [View repository](https://github.com/ablanchard-dev/hyperdex)
-
-</details>
-
-<sub>The animations illustrate the projects. They contain no live telemetry, personal records or market feeds.</sub>
-
-<!-- activity --><a href="https://github.com/ablanchard-dev?tab=repositories">All public repositories</a><!-- /activity -->
-
+For a reproducible bug or a research question, open an issue in the relevant repository. For security reports, follow that project’s private reporting instructions.
