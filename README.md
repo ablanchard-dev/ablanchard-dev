@@ -41,6 +41,6 @@ I use C# and .NET for Windows applications, Python for evaluation and automation
 
 ## Activity and contact
 
-<!-- activity --><a href="https://github.com/ablanchard-dev?tab=repositories">All public repositories</a><!-- /activity --> · [Public contributions](https://github.com/ablanchard-dev?tab=overview) · [DrDXT Discord](https://discord.gg/z6HJWDzfB3)
+<!-- activity --><a href="https://github.com/ablanchard-dev?tab=repositories">12 public repositories · 29 followers</a><!-- /activity --> · [Public contributions](https://github.com/ablanchard-dev?tab=overview) · [DrDXT Discord](https://discord.gg/z6HJWDzfB3)
 
 For a reproducible bug or a research question, open an issue in the relevant repository. For security reports, follow that project’s private reporting instructions.
